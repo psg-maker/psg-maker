@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:3b82f6&height=190&section=header&text=Park%20Seonggeun&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Park Seong Geun" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:3b82f6&height=190&section=header&text=Park%20Seong%20Geun&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Park Seong Geun" width="100%" />
 </p>
 
 <p align="center">
